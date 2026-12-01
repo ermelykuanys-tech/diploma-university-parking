@@ -28,17 +28,17 @@
 
 ### 1\. Use Case
 
-<!-- кейін толтырылады: docs/diagrams/01-usecase.png -->
+<!-- кейін толтырылады: diagrams/01-usecase.png -->
 
 ### 2\. Class
 
-<!-- кейін толтырылады: docs/diagrams/02-class.png -->
+<!-- кейін толтырылады: diagrams/02-class.png -->
 
 ### 3\. Activity: Тұрақ орнын брондау
 
-!\[Activity](docs/diagrams/03-activity.png)
+![Activity](diagrams/03-activity.png)
 
 ### 4\. Sequence: Тұрақ орнын брондау
 
-!\[Sequence](docs/diagrams/04-sequence.png)
+![Sequence](diagrams/04-sequence.png)
 
