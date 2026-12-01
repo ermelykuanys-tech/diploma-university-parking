@@ -36,9 +36,10 @@
 
 ### 3\. Activity: Тұрақ орнын брондау
 
-![Activity](diagrams/03-activity.png)
+<img src="diagrams/03-activity.png" alt="Activity" width="600">
 
 ### 4\. Sequence: Тұрақ орнын брондау
 
-![Sequence](diagrams/04-sequence.png)
+<img src="diagrams/04-sequence.png" alt="Sequence" width="800">
+
 
