@@ -57,14 +57,14 @@
 ### 7. Интерфейс
 Figma: https://www.figma.com/design/LJBrVsJsAyaYZAW9AB4zFn/Untitled?node-id=0-1&p=f&t=YQ85s1om1B2WJvqO-0
 
-![Экран 1](diagrams/ui/01-login.png)
-![Экран 2](diagrams/ui/02-dashboard.png)
-![Экран 3](diagrams/ui/03-parking-map.png)
-![Экран 4](diagrams/ui/04-qr-pass.png)
-![Экран 5](diagrams/ui/05-waitlist.png)
-![Экран 6](diagrams/ui/06-vehicles.png)
-![Экран 7](diagrams/ui/07-guard.png)
-![Экран 8](diagrams/ui/08-admin.png)
+![Экран 1](diagrams/ui/01_Login.svg)
+![Экран 2](diagrams/ui/02_Dashboard_AI.svg)
+![Экран 3](diagrams/ui/03_Parking_Map.svg)
+![Экран 4](diagrams/ui/04_QR_Pass.svg)
+![Экран 5](diagrams/ui/05_Waitlist_AI.svg)
+![Экран 6](diagrams/ui/06_My_Vehicles.svg)
+![Экран 7](diagrams/ui/07_Guard_KPP.svg)
+![Экран 8](diagrams/ui/08_Admin_Analytics.svg)
 
 ### 8. Сапа
 Тест-кейстер: [tests.md](docs/tests.md)
