@@ -1,0 +1,19 @@
+<svg width="375" height="760" viewBox="0 0 375 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="375" height="760" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="25" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A">Күту тізімі және AI қайта бөлу</text>
+
+  <rect x="25" y="85" width="325" height="145" rx="16" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="42" y="115" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857">⚡ АВТОМАТТЫ ЖАҢАРТУ</text>
+  <text x="42" y="142" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">Басқа оқытушының сабағы ауысты!</text>
+  <text x="42" y="166" font-family="Arial, sans-serif" font-size="12" fill="#334155">Сізге А-корпус жанынан A-02 орны босады.</text>
+  <rect x="42" y="180" width="290" height="36" rx="8" fill="#10B981"/>
+  <text x="135" y="203" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">Орынды қабылдау</text>
+
+  <text x="25" y="270" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A">Кезектегі басымдық алгоритмі:</text>
+  <rect x="25" y="290" width="325" height="180" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="40" y="320" font-family="Arial, sans-serif" font-size="13" fill="#0F172A">1. 1-сабаққа дейінгі уақыт (30 мин қалды)</text>
+  <text x="40" y="350" font-family="Arial, sans-serif" font-size="13" fill="#0F172A">2. Ғимарат сәйкестігі (А-корпус)</text>
+  <text x="40" y="380" font-family="Arial, sans-serif" font-size="13" fill="#0F172A">3. Мүгедектік / Қызметтік басымдық</text>
+  <text x="40" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB">Сіздің кезегіңіз: #1 (Басымдық: 4.8)</text>
+  <text x="105" y="730" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">5-экран: Күту тізімі (AI)</text>
+</svg>

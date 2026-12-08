@@ -1,0 +1,21 @@
+<svg width="375" height="760" viewBox="0 0 375 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="375" height="760" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="25" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A">Белсенді QR-рұқсатнама</text>
+  <rect x="45" y="90" width="285" height="285" rx="20" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="85" y="130" width="205" height="205" fill="#0F172A"/>
+  <rect x="105" y="150" width="50" height="50" fill="#FFFFFF"/>
+  <rect x="220" y="150" width="50" height="50" fill="#FFFFFF"/>
+  <rect x="105" y="265" width="50" height="50" fill="#FFFFFF"/>
+  <rect x="170" y="210" width="40" height="40" fill="#3B82F6"/>
+
+  <text x="115" y="410" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#1E3A8A">Орын: A-01 (P1)</text>
+  <text x="90" y="440" font-family="Arial, sans-serif" font-size="14" fill="#475569">07.12.2026 | 08:15 – 12:45</text>
+  <text x="110" y="468" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">Нөмір: 123ABC02</text>
+
+  <rect x="25" y="510" width="325" height="48" rx="12" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="95" y="539" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#B45309">Уақытты +30 мин ұзарту</text>
+
+  <rect x="25" y="572" width="325" height="48" rx="12" fill="#FEE2E2"/>
+  <text x="115" y="601" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#DC2626">Броньды болдырмау</text>
+  <text x="115" y="730" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">4-экран: QR-рұқсатнама</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="375" height="760" viewBox="0 0 375 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="375" height="760" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="25" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A">Менің көліктерім</text>
+
+  <rect x="25" y="85" width="325" height="105" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="45" y="118" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A">Toyota Camry 70</text>
+  <text x="45" y="144" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1D4ED8">Мем. нөмір: 123ABC02</text>
+  <text x="45" y="170" font-family="Arial, sans-serif" font-size="12" fill="#16A34A">● Негізгі көлік (Белсенді)</text>
+
+  <rect x="25" y="210" width="325" height="105" rx="14" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="45" y="243" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A">Zeekr 001 (Электромобиль)</text>
+  <text x="45" y="269" font-family="Arial, sans-serif" font-size="14" fill="#475569">Мем. нөмір: 789EVV02</text>
+  <text x="45" y="295" font-family="Arial, sans-serif" font-size="12" fill="#2563EB">⚡ EV зарядтау аймағы қолжетімді</text>
+
+  <rect x="25" y="345" width="325" height="48" rx="12" fill="#2563EB"/>
+  <text x="115" y="374" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">+ Жаңа көлік қосу</text>
+  <text x="115" y="730" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">6-экран: Көліктер</text>
+</svg>

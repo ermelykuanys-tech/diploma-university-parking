@@ -1,0 +1,25 @@
+<svg width="375" height="760" viewBox="0 0 375 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="375" height="760" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="25" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A">Сәлем, Ерлан Болатұлы!</text>
+  <text x="25" y="72" font-family="Arial, sans-serif" font-size="12" fill="#16A34A">● Сабақ кестесі синхрондалған</text>
+
+  <rect x="25" y="95" width="325" height="165" rx="16" fill="#1E40AF"/>
+  <text x="45" y="125" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#93C5FD">AI ҰСЫНЫС (ЕРТЕҢГІ КЕСТЕ БОЙЫНША)</text>
+  <text x="45" y="155" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">А-корпус • P1 Аймағы</text>
+  <text x="45" y="180" font-family="Arial, sans-serif" font-size="13" fill="#DBEAFE">1-сабақ: 08:30 (305-ауд.) • Орын: A-01</text>
+  <rect x="45" y="200" width="285" height="42" rx="10" fill="#22C55E"/>
+  <text x="115" y="226" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">1 батырмамен растау</text>
+
+  <text x="25" y="295" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A">Менің сабақ кестем (Дүйсенбі)</text>
+  <rect x="25" y="310" width="325" height="75" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="338" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">08:30 – 10:20 | Веб-технологиялар</text>
+  <text x="40" y="362" font-family="Arial, sans-serif" font-size="12" fill="#475569">А-корпус, 305-ауд. (Жақын тұрақ: P1)</text>
+
+  <rect x="25" y="398" width="325" height="75" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="426" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">10:30 – 12:30 | Деректер қоры</text>
+  <text x="40" y="450" font-family="Arial, sans-serif" font-size="12" fill="#475569">А-корпус, 412-ауд.</text>
+
+  <rect x="25" y="500" width="325" height="50" rx="12" fill="#EFF6FF"/>
+  <text x="95" y="530" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1D4ED8">Тұрақ картасын ашу →</text>
+  <text x="105" y="730" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">2-экран: Басты бет (AI)</text>
+</svg>
