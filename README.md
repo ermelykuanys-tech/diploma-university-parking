@@ -67,5 +67,9 @@ Figma: https://www.figma.com/design/LJBrVsJsAyaYZAW9AB4zFn/Untitled?node-id=0-1&
 ![Экран 8](diagrams/ui/08_Admin_Analytics.svg)
 
 ### 8. Сапа
+
 Тест-кейстер: [tests.md](docs/tests.md)
-Жобалау үлгісі, қауіпсіздік: [quality.md](docs/quality.md)
+
+Жобалау үлгісі (Strategy), қауіпсіздік (STRIDE), өнімділік талаптары: [quality.md](docs/quality.md)
+
+Жобалау үлгісінің коды: [code/SpotAllocationStrategy.php](code/SpotAllocationStrategy.php)
