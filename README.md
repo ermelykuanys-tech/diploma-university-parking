@@ -55,7 +55,7 @@
 ![Container](diagrams/05-c4-container.png)
 
 ### 7. Интерфейс
-Figma: https://www.figma.com/design/LJBrVsJsAyaYZAW9AB4zFn/Untitled?node-id=0-1&p=f&t=YQ85s1om1B2WJvqO-0
+Figma: https://www.figma.com/proto/LJBrVsJsAyaYZAW9AB4zFn/%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC-%D0%BF%D0%B0%D1%80%D0%BA%D0%B8%D0%BD%D0%B3?node-id=0-1&t=RoexIUU49xRcSMGc-1
 
 ![Экран 1](diagrams/ui/01_Login.svg)
 ![Экран 2](diagrams/ui/02_Dashboard_AI.svg)
